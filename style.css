@@ -87,7 +87,7 @@
     border-style: solid;
     border-width: 1px;
     border-color: #0f8f46;
-    background-image: radial-gradient( #19b858, #0f8f46, #075e35);
+    background-image: liniar-gradient( at top,#19b858, #0f8f46, #075e35);
     padding: 10px;
     color: #ffffff;
     font-family: "Roboto";
