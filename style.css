@@ -183,7 +183,7 @@ html {
     margin-bottom: 20px;
 }
 .destination-card:hover {
-    background-image:radial-gradient( #FFFFFF, #DCEEFF, #A7D8FF);
+    background-image:liniear-gradient(to right, #FFFFFF, #DCEEFF, #A7D8FF);
     border-style: solid;
     border-width:0px;
     border-color: #ffffff;
