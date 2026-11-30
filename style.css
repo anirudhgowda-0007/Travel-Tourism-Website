@@ -248,7 +248,7 @@ html {
 .button {
     color: white;
     font-family: "Roboto";
-    background-color: 	#008088;
+    background-image:linear-gradient(135deg, #008088, #00C9C8);
 
 }
 .dut-section-main-heading {
