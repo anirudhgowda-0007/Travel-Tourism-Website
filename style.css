@@ -219,7 +219,7 @@
     border-width: 3px;
     border-color: #ffffff;
     padding: 10px;
-    color: black;
+    background-image:linear-gradient(to right, #00C6FF , #0072FF);
     width: 200px;
     font-family: "Roboto";
     margin: 20px 0px 0px 0px;
@@ -227,8 +227,8 @@
 }
 
 .section-button:hover {
-    color: #ffffff;
-    background-color: #000000;
+    color: #000000;
+    background-image:linear-gradient(#00C6FF → #0072FF);
 }
 .button {
     color: white;
