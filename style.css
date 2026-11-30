@@ -8,7 +8,9 @@
     padding-top:100px;
 
 }
-
+html {
+    scroll-behavior: smooth;
+}
 .brand-logo {
     height: 80px;
     width: auto;
