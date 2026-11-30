@@ -303,11 +303,11 @@
 }
 .follow-us-section{
     height:100%;
-    background-image:linear-gradient(135deg, #141E30, #243B55, #4CA1AF)
+    background-image:linear-gradient(120deg, #2193b0, #6dd5ed, #b2fefa)
 }
 .follow-us-section-element{
     font-size:35px;
-    color: #000000;
+    color: #0d6e69;
 }
 .follow-us-section-element-bg{
      background-color: #e6f4f1;
