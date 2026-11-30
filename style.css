@@ -29,6 +29,8 @@
 
 .book-nav-btn {
     border-radius: 10px;
+    border-width:1px;
+    border-color:#fcff5c;
     padding: 8px 20px;
     font-weight: 600;
     color:#000000;
