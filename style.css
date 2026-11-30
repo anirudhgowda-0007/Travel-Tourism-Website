@@ -182,6 +182,13 @@ html {
     border-radius:16px;
     margin-bottom: 20px;
 }
+.destination-card:hover {
+    background-image:linear-gradient(120deg, #ee0979, #ff6a00, #ffd452);
+    border-style: solid;
+    border-color: #ffffff;
+    border-radius:16px;
+    margin-bottom: 20px;
+}
 
 
 .destinations-section {
