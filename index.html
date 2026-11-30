@@ -26,8 +26,8 @@
 </head>
 
 <body>
-    <header >
-        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top w-100" >
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top w-100">
             <div class="container-fluid">
                 <a class="navbar-brand" href="#">
                     <img src="https://i.postimg.cc/ryWHpzHy/Ani-Travels-Globe-Adventure-Logo.png" class="brand-logo">
@@ -38,11 +38,11 @@
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
                     <div class="navbar-nav m-auto">
-                        <a class="nav-link active nav-item-link" href="#" >Home</a>
-                        <a class="nav-link nav-item-link" href="#benifits" >Benefits</a>
-                        <a class="nav-link nav-item-link " href="#" >Destination</a>
-                        <a class="nav-link nav-item-link" href="#" >About</a>
-                        <a class="nav-link nav-item-link" href="#" >Contact</a>
+                        <a class="nav-link active nav-item-link" href="#">Home</a>
+                        <a class="nav-link nav-item-link" href="#benifits">Benefits</a>
+                        <a class="nav-link nav-item-link " href="#">Destination</a>
+                        <a class="nav-link nav-item-link" href="#">About</a>
+                        <a class="nav-link nav-item-link" href="#">Contact</a>
 
                         <a class="nav-link " href="#">
                             <button class="btn btn-success book-nav-btn">Book Now</button>
@@ -156,8 +156,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-md-12 col-lg-12 col-sm-12 ">
-                    <h1 class="section-title">Explore.<span
-                            style=" font-family:Monoton, cursive;
+                    <h1 class="section-title">Explore.<span style=" font-family:Monoton, cursive;
     font-style: italic;
     color: #f59e0b;
     text-decoration: underline;
@@ -360,11 +359,38 @@
                     <h1 class="offer-section-heading">Get up to <span class="offer-section-heading-highlight">40%</span>
                         OFF </h1>
                     <p class="offer-section-discription">On Your Next Travel Booking</p>
-                    <button class="offer-section-button">Book Now
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                    
+                    <!-- Button trigger modal -->
+                    <button type="button" class="offer-section-button" data-toggle="modal" data-target="#exampleModal">
+                        Book Now
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-arrow-right" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
                         </svg>
                     </button>
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="exampleModalLabel">Reedem Gift</h5>
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true">&times;</span>
+                                    </button>
+                                </div>
+                                <div class="modal-body">
+                                    
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -376,13 +402,13 @@
                     <h1 class="follow-us-section-main-heading">Follow Us</h1>
                     <div class="d-flex flex-row justify-content-center">
                         <div class="follow-us-section-element-bg">
-                           <i class="fa-brands fa-instagram follow-us-section-element"></i>
+                            <i class="fa-brands fa-instagram follow-us-section-element"></i>
                         </div>
                         <div class="follow-us-section-element-bg">
-                           <i class="fa-brands fa-twitter follow-us-section-element"></i>
-                         </div>
+                            <i class="fa-brands fa-twitter follow-us-section-element"></i>
+                        </div>
                         <div class="follow-us-section-element-bg">
-                           <i class="fa-brands fa-facebook follow-us-section-element"></i>
+                            <i class="fa-brands fa-facebook follow-us-section-element"></i>
                         </div>
                     </div>
                 </div>
