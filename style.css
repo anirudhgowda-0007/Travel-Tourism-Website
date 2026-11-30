@@ -303,7 +303,7 @@
 }
 .follow-us-section{
     height:100%;
-    background-image:linear-gradient(120deg, #2193b0, #6dd5ed, #b2fefa)
+    background-image:radial-gradient(120deg, #2193b0, #6dd5ed, #b2fefa)
 }
 .follow-us-section-element{
     font-size:35px;
