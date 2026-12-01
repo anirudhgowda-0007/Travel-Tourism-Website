@@ -156,6 +156,7 @@ html {
     border-style: outset;
     border-color: #e5eaf4;
     border-radius: 12px;
+    padding:6px;
 }
 
 .wtu-card-image {
@@ -248,17 +249,23 @@ html {
     font-family: "Roboto";
     margin: 20px 0px 0px 0px;
     font-weight: bold;
+    transition: all 0.3s ease-in-out;
 }
 
 .section-button:hover {
     color: #000000;
+    padding: 12px;
     background-image:linear-gradient(#00C6FF, #0072FF);
 }
 .button {
     color: white;
     font-family: "Roboto";
     background-image:linear-gradient(135deg, #008088, #00C9C8);
+    transition: all 0.2s ease-in-out;
 
+}
+.button:hover{
+    padding: 10px;
 }
 .dut-section-main-heading {
     color: 	#004060;
@@ -317,10 +324,12 @@ html {
     font-weight: 600;
     font-size: 1.05rem;
      width: fit-content;
+     transition: all 0.2s ease-in-out;
 }
 .offer-section-button:hover {
     background-color: #0b4a4b;
     color: #ffffff;
+     padding: 16px 36px;
 }
 .follow-us-section{
     height:100%;
