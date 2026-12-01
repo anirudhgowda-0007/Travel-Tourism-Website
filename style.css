@@ -242,7 +242,7 @@ html {
     font-family: "Roboto";
     margin: 20px 0px 0px 0px;
     font-weight: bold;
-    transition: all 0.3s ease-in-out;
+    transition: all 1s ease-in-out;
 }
 
 .section-button:hover {
@@ -289,6 +289,14 @@ html {
     border-radius: 50px;
     padding: 10px 22px;
     width: fit-content;
+    transition: all 0.2s ease-in-out;
+}
+.offer-section-tag:hover{
+    color: #ffffff;
+    background-color: #0d6e69;
+    border-style:solid;
+    border-color:#0d6e69;
+    padding: 12px 24px;
 }
 .offer-section-heading{
     color:#008088;
