@@ -285,6 +285,10 @@ html {
     color: 	#004060;
     font-family: "Roboto";
     font-weight: bold;
+    transition:transform 0.3s ease-in-out;
+}
+.dut-section-main-heading:hover{
+    transform:scale(1.2) translateY(-5px);
 }
 .dut-section-discription{
     color:#586878;
