@@ -250,23 +250,25 @@ html {
     font-family: "Roboto";
     margin: 20px 0px 0px 0px;
     font-weight: bold;
-    transition: all 1s ease-in-out;
+    transition:transform 1s ease-in-out;
 }
 
 .section-button:hover {
     color: #000000;
     padding: 12px;
     background-image:linear-gradient(#00C6FF, #0072FF);
+    transform:scale(1.05) translateY(-10px);
 }
 .button {
     color: white;
     font-family: "Roboto";
     background-image:linear-gradient(135deg, #008088, #00C9C8);
-    transition: all 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out;
 
 }
 .button:hover{
     padding: 10px;
+    transform:scale(1.05) translateY(-10px);
 }
 .dut-section-main-heading {
     color: 	#004060;
