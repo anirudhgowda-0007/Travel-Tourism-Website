@@ -195,7 +195,10 @@ html {
     border-color: #ffffff;
     border-radius:16px;
     margin-bottom: 20px;
-    transition: all 1s ease-in-out;
+    transition:transform 1s ease-in-out;
+}
+.destination-card:hover {
+    transform:scale(1.05);
 }
 
 .destinations-section {
@@ -210,12 +213,17 @@ html {
     font-weight: bold;
     font-size:3rem;
     padding-top: 20px;
+    transition: transform 1s ease-in-out;
 
 }
 .section-subtitle {
     color: grey;
     font-family: "Playfair Display";
     text-align: center;
+    transition: transform 1s ease-in-out;
+}
+.section-title:hover, .section-subtitle:hover{
+    transform:scale(1.2) translateY(-10px);
 }
 
 .destination-card-bottom-section{
