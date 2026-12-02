@@ -297,6 +297,7 @@ html {
 .dute-section{
     background-color: #f9fbfe;
     height:100%;
+}
 .about-section-image{
 
  transition: all 1s ease-in-out;
@@ -432,5 +433,3 @@ html {
     font-size:50px;
 }
 
-
-}
