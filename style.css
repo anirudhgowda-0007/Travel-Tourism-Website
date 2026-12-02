@@ -155,7 +155,7 @@ html {
      transition: transform 1s ease-in-out;  
 }
 .wtu-container-heading:hover, .wtu-container-paragraph:hover{
-    transform:translateY(10px) scale(1,1);
+    transform:translateY(3px) scale(1,1);
     
 }
 
@@ -170,7 +170,7 @@ html {
 }
 
 .wtu-card:hover {
-    transform:translateY(-10px) scale(1.05) ;
+    transform:translateY(-10px) translateX(12px) scale(1.05) ;
 }
 
 .wtu-card-image {
