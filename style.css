@@ -288,12 +288,16 @@ html {
     transition:transform 0.3s ease-in-out;
 }
 .dut-section-main-heading:hover{
-    transform:scale(1.2) translateY(-5px);
+    transform:scale(1.1) translateY(-5px);
 }
 .dut-section-discription{
     color:#586878;
     font-family:"Roboto";
+    transition:transform 0.3s ease-in-out;
 
+}
+.dut-section-discription:hover{
+    transform:scale(1.1) translateY(-5px);
 }
 .dute-section{
     background-color: #f9fbfe;
