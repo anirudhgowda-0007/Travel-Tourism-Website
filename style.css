@@ -72,7 +72,7 @@ html {
     transition: transform 1s ease-in-out;
 }
 .hero-title:hover{
-    transform:scale(1.5) translateY(-20px);
+    transform:scale(1.2) translateY(-20px);
 }
 
 .hero-description {
