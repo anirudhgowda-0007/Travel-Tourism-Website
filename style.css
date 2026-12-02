@@ -208,9 +208,10 @@ html {
     margin-bottom: 20px;
     transition:transform 1s ease-in-out;
 }
-.destination-card:hover {
-    transform:scale(1.05);
-}
+
+.destination-card-image :hover {
+    transform: scale(1.05);
+} 
 
 .destinations-section {
     background-color: #f9fbfe;
@@ -302,7 +303,12 @@ html {
 .dute-section{
     background-color: #f9fbfe;
     height:100%;
+.about-section-image{
 
+ transition: all 1s ease-in-out;
+}
+.about-section-image:hover{
+    transform:scale(1.1);
 }
 .offer-section{
     background-color: #f9fbfe;
