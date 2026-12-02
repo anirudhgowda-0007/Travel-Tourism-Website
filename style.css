@@ -109,13 +109,9 @@ html {
 }
 
 .hero-cta-button:hover {
-    color: #ffffff;
-    background-color:transparent;
-    border-style:solid;
-    border-width: 1px;
-     padding:14px;
-     transform:scale(1.1);
-
+    color: #183b56;
+    background-color: #ffffff;
+    transform: translateY(5px);
 }
 
 .hero-cta-button1:hover {
@@ -125,7 +121,7 @@ html {
     border-style:solid;
     border-width: 1px;
      padding:14px;
-      transform:scale(1.1);
+      transform:translateY(5px);
 }
 .wtu-container {
     height: 100%;
@@ -138,12 +134,18 @@ html {
     color: #183b56;
     font-family: "Roboto";
     padding: 5px;
+    transition: transform 1s ease-in-out;
 }
 
 .wtu-container-paragraph {
     color: #183b56;
     font-family: "Roboto";
     padding: 5px;
+     transition: transform 1s ease-in-out;  
+}
+.wtu-container-heading:hover, .wtu-container-paragraph:hover{
+    transform:translateY(10px) scale(1,1);
+    
 }
 
 .wtu-card {
@@ -153,17 +155,11 @@ html {
     border-style: solid;
     border-color: #e5eaf4;
     border-radius: 12px;
-    transition: all 0.3s ease-in-out;
+    transition: transform 0.3s ease-in-out;
 }
 
 .wtu-card:hover {
-    height: 100%;
-    background-color: #ffffff;
-    border-width: 3px;
-    border-style: outset;
-    border-color: #e5eaf4;
-    border-radius: 12px;
-    padding:6px;
+    transform:translateY(-10px) scale(1.05) ;
 }
 
 .wtu-card-image {
