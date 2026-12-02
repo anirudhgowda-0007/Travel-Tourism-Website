@@ -50,7 +50,7 @@ html {
     background: rgba(255, 255, 255, 0.12);
     backdrop-filter: blur(6px);
     border-radius: 14px;
-    transition: transform 0.3s ease;
+    transition: transform 1s ease;
 }
 
 .hero-stats:hover {
