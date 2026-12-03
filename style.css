@@ -179,11 +179,24 @@ html {
     border-color: #e5eaf4;
     border-radius: 12px;
     transition: transform 0.3s ease-in-out;
-     animation: hero-title 2s 1 alternate;
+    animation: wtu-card 2s infinite alternate;
 }
 
 .wtu-card:hover {
     transform:translateY(-10px) translateX(12px) scale(1.05) ;
+}
+@keyframes wtu-card{
+    
+    0%{
+        transform:translateY(30px) ;
+    }
+    50%{
+        transform:translateY(15px) ;
+    }
+    100%{
+        transform:translateY(0px) ;
+    }
+
 }
 
 .wtu-card-image {
