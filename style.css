@@ -51,6 +51,7 @@ html {
     backdrop-filter: blur(6px);
     border-radius: 14px;
     transition: transform 1s ease;
+    animation: hero-title 2s 1 alternate;
 }
 
 .hero-stats:hover {
@@ -79,15 +80,18 @@ html {
     font-weight: bold;
     font-size: 60px;
     margin: 0px 0px 0px 0px;
-    animation:hero-title 10s infinite alternate;
+    animation:hero-title 2s 1 alternate;
     transition: transform 1s ease-in-out;
 }
 @keyframes hero-title{
     0%{
-        transform:translateY(-10px);
+        transform:translateY(-10px) scale(0.7,0.7);
+    }
+    50%{
+        transform:translateY(10px) scale(1.1,1.1);
     }
     100%{
-        transform:translateY(10px);
+        transform:translateY(0px) scale(1,1);
     }
 }
 
@@ -95,7 +99,7 @@ html {
     color: #ffffff;
     font-family: "Roboto";
     text-align: center;
-    animation:hero-title 2s infinite alternate;
+    animation:hero-title 2s 1 alternate;
 }
 
 .hero-cta-button {
@@ -109,7 +113,7 @@ html {
     margin: 20px 0px 0px 0px;
     font-weight: bold;
      transition: transform 1s ease-in-out;
-      animation:hero-title 2s infinite alternate;
+      animation:hero-title 2s 1 alternate;
 }
 
 .hero-cta-button1 {
@@ -124,7 +128,7 @@ html {
     margin: 20px 0px 0px 0px;
     font-weight: bold;
     transition: transform 1s ease-in-out;
-     animation:hero-title 2s infinite alternate;
+     animation:hero-title 2s 1 alternate;
 }
 
 .hero-cta-button:hover {
@@ -175,6 +179,7 @@ html {
     border-color: #e5eaf4;
     border-radius: 12px;
     transition: transform 0.3s ease-in-out;
+     animation: hero-title 2s 1 alternate;
 }
 
 .wtu-card:hover {
