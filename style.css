@@ -84,10 +84,13 @@ html {
 }
 @keyframes hero-title{
     0%{
-        transform:translateY(0px) scale(1,1);
+        transform:translateY(-10px);
+    }
+    50%{
+        transform:translateY(0px);
     }
     100%{
-        transform:translateY(-10px) scale(1.1,1.1);
+        transform:translateY(10px);
     }
 }
 
@@ -95,6 +98,7 @@ html {
     color: #ffffff;
     font-family: "Roboto";
     text-align: center;
+    animation:hero-title 2s infinite alternate;
 }
 
 .hero-cta-button {
@@ -108,6 +112,7 @@ html {
     margin: 20px 0px 0px 0px;
     font-weight: bold;
      transition: transform 1s ease-in-out;
+      animation:hero-title 2s infinite alternate;
 }
 
 .hero-cta-button1 {
@@ -122,6 +127,7 @@ html {
     margin: 20px 0px 0px 0px;
     font-weight: bold;
     transition: transform 1s ease-in-out;
+     animation:hero-title 2s infinite alternate;
 }
 
 .hero-cta-button:hover {
