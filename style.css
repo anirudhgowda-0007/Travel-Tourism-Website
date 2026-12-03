@@ -234,6 +234,8 @@ html {
     border-radius:16px;
     margin-bottom: 20px;
     transition:transform 1s ease-in-out;
+     animation: wtu-card 2s infinite alternate;
+
 }
 .destinations-section {
     background-color: #f9fbfe;
