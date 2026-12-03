@@ -14,6 +14,7 @@ html {
 .brand-logo {
     height: 80px;
     width: auto;
+    animation-name:zoomIn 0.8s ease-out  0s 1 normal;
 
 }
 .nav-item-link {
@@ -83,18 +84,7 @@ html {
     animation:hero-title 1s 1 alternate;
     transition: transform 1s ease-in-out;
 }
-@keyframes hero-title{
-     0% {
-        opacity: 0;
-        transform: translateY(28px) scale(0.97);
-        filter: blur(4px);
-    }
-    100% {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-        filter: blur(0);
-    }
-}
+
 
 .hero-description {
     color: #ffffff;
@@ -186,19 +176,7 @@ html {
 .wtu-card:hover {
     transform:translateY(-10px) translateX(12px) scale(1.05) ;
 }
-@keyframes wtu-card{
-    
-    0%{
-        transform:translateY(30px) ;
-    }
-    50%{
-        transform:translateY(15px) ;
-    }
-    100%{
-        transform:translateY(0px) ;
-    }
 
-}
 
 .wtu-card-image {
     height: 90px;
@@ -234,7 +212,6 @@ html {
     border-radius:16px;
     margin-bottom: 20px;
     transition:transform 1s ease-in-out;
-     animation: wtu-card 2s infinite alternate;
 
 }
 .destinations-section {
@@ -463,3 +440,44 @@ html {
     font-size:50px;
 }
 
+@keyframes fadeSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes fadeSlideDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes zoomIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes floatBadge {
+    0% {
+        transform: translateY(0px);
+    }
+    100% {
+        transform: translateY(-15px);
+    }
+}
