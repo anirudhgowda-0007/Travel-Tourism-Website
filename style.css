@@ -14,7 +14,7 @@ html {
 .brand-logo {
     height: 80px;
     width: auto;
-    animation-name:zoomIn 0.8s ease-out  0s 1 normal;
+    animation:zoomIn 0.8s ease-out  0s 1 normal;
 
 }
 .nav-item-link {
@@ -52,7 +52,6 @@ html {
     backdrop-filter: blur(6px);
     border-radius: 14px;
     transition: transform 1s ease;
-    animation: hero-title 2s 1 alternate;
 }
 
 .hero-stats:hover {
@@ -81,8 +80,7 @@ html {
     font-weight: bold;
     font-size: 60px;
     margin: 0px 0px 0px 0px;
-    animation:hero-title 1s 1 alternate;
-    transition: transform 1s ease-in-out;
+    animation:fadeSlideDown 1s ease-out 0.2s 1 normal backwards;
 }
 
 
@@ -90,7 +88,8 @@ html {
     color: #ffffff;
     font-family: "Roboto";
     text-align: center;
-    animation:hero-title 2s 1 alternate;
+      animation: fadeSlideUp  1s ease-out 0.5s  1 normal  backwards;
+    
 }
 
 .hero-cta-button {
@@ -103,8 +102,8 @@ html {
     font-family: "Roboto";
     margin: 20px 0px 0px 0px;
     font-weight: bold;
-     transition: transform 1s ease-in-out;
-      animation:hero-title 2s 1 alternate;
+    transition: transform 1s ease-in-out;
+    
 }
 
 .hero-cta-button1 {
