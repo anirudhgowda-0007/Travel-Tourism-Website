@@ -52,6 +52,7 @@ html {
     backdrop-filter: blur(6px);
     border-radius: 14px;
     transition: transform 1s ease;
+    animation: zoomIn 1s ease-out 0.5s 1 normal backwards;
 }
 
 .hero-stats:hover {
@@ -103,8 +104,10 @@ html {
     margin: 20px 0px 0px 0px;
     font-weight: bold;
     transition: transform 1s ease-in-out;
-    
+
+    animation:fadeSlideUp 1s ease-out 0.8s 1 normal backwards;
 }
+
 
 .hero-cta-button1 {
     border-radius: 4px;
@@ -118,7 +121,8 @@ html {
     margin: 20px 0px 0px 0px;
     font-weight: bold;
     transition: transform 1s ease-in-out;
-     animation:hero-title 2s 1 alternate;
+    animation:fadeSlideUp 1s ease-out 0.8s 1 normal backwards;
+  
 }
 
 .hero-cta-button:hover {
@@ -169,7 +173,7 @@ html {
     border-color: #e5eaf4;
     border-radius: 12px;
     transition: transform 0.3s ease-in-out;
-    animation: wtu-card 2s infinite alternate;
+    animation: fadeSlideUp 1s ease-out 0.3s 1 normal backwards;
 }
 
 .wtu-card:hover {
@@ -186,17 +190,20 @@ html {
     font-family: "Roboto";
     color: #183b56;
     font-size: 32px;
+     animation:zoomIn 0.8s ease-out  0s 1 normal;
 }
 
 .wtu-card-discription {
     font-family: "Roboto";
     color: #183b56;
+     animation:zoomIn 0.8s ease-out  0s 1 normal;
 }
 
 .destination-card-image {
     width: 100%;
     border-radius: 32px;
     transition: transform 0.3s ease-in-out;
+     animation:zoomIn 0.8s ease-out  0s 1 normal;
 }
 .destination-card-image:hover{
     transform:scale(1.15);
@@ -211,6 +218,13 @@ html {
     border-radius:16px;
     margin-bottom: 20px;
     transition:transform 1s ease-in-out;
+     animation-name: zoomIn;
+    animation-duration: 0.9s;
+    animation-timing-function: ease-out;
+    animation-delay: 0.2s;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: backwards;
 
 }
 .destinations-section {
@@ -307,7 +321,15 @@ html {
 .about-section-image{
 
  transition: all 1s ease-in-out;
+  animation-name: zoomIn;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+    animation-delay: 0.2s;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: backwards;
 }
+
 .about-section-image:hover{
     transform:scale(1.1);
 }
@@ -356,6 +378,12 @@ html {
     width:80%;
     height:80%;
     transition: all 1s ease-in-out;
+    animation-name: floatBadge;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
 }
 .offer-section-image:hover{
     width:100%;
