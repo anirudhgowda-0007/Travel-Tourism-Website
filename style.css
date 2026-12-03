@@ -80,7 +80,7 @@ html {
     font-weight: bold;
     font-size: 60px;
     margin: 0px 0px 0px 0px;
-    animation:hero-title 2s 1 alternate;
+    animation:hero-title 1s 1 alternate;
     transition: transform 1s ease-in-out;
 }
 @keyframes hero-title{
