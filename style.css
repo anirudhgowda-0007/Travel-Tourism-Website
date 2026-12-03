@@ -104,7 +104,6 @@ html {
     margin: 20px 0px 0px 0px;
     font-weight: bold;
     transition: transform 1s ease-in-out;
-
     animation:fadeSlideUp 1s ease-out 0.8s 1 normal backwards;
 }
 
@@ -137,8 +136,8 @@ html {
     border-color: #1d421e;
     border-style:solid;
     border-width: 1px;
-     padding:14px;
-      transform:translateY(5px);
+    padding:14px;
+    transform:translateY(5px);
 }
 .wtu-container {
     height: 100%;
@@ -173,7 +172,7 @@ html {
     border-color: #e5eaf4;
     border-radius: 12px;
     transition: transform 0.3s ease-in-out;
-    animation:fadeSlideUp 1s ease-out 0.3s 1 normal backwards;
+    animation:fadeSlideUp 1s ease-out 3s 1 normal backwards;
 }
 
 .wtu-card:hover {
