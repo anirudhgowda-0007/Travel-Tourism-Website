@@ -79,15 +79,12 @@ html {
     font-weight: bold;
     font-size: 60px;
     margin: 0px 0px 0px 0px;
-    animation:hero-title 2s infinite alternate;
+    animation:hero-title 10s infinite alternate;
     transition: transform 1s ease-in-out;
 }
 @keyframes hero-title{
     0%{
         transform:translateY(-10px);
-    }
-    50%{
-        transform:translateY(0px);
     }
     100%{
         transform:translateY(10px);
