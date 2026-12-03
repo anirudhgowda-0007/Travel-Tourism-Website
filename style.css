@@ -173,7 +173,7 @@ html {
     border-color: #e5eaf4;
     border-radius: 12px;
     transition: transform 0.3s ease-in-out;
-    animation: fadeSlideUp 1s ease-out 0.3s 1 normal backwards;
+    animation:fadeSlideUp 1s ease-out 0.3s 1 normal backwards;
 }
 
 .wtu-card:hover {
